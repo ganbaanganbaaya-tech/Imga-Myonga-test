@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Имга Мёнга — Солонгос ресторан",
+      "hasCanvas": false,
+      "bodyTextLen": 3223,
+      "bodyTextHash": "184edda29cd0b1edd231568d7a101d335777e64505b7244023ceda6e20b11ad8",
+      "bodyTextPrefix": "Имга Мёнга НЭЭХ 임가명가 Имга Мёнга Амт Цэс Ширээ VIP Хаяг 7753-0909",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Имга Мёнга — Солонгос ресторан",
+      "hasCanvas": false,
+      "bodyTextLen": 3172,
+      "bodyTextHash": "6b3ab689de13ebbb45cafa5f628f247c46683652c9c3264b4d68c20520aac757",
+      "bodyTextPrefix": "Имга Мёнга НЭЭХ 임가명가 Имга Мёнга УЛААНБААТАР · EMERALD RESIDENCE ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
